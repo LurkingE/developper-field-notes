@@ -7,6 +7,47 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <h1>Developer Field Notes</h1>
+    <div class="gitvsgithub">
+        <p class="git">Git is a free, open-source tool that runs on your computer. It tracks every change you make to your project files, creating a history of versions. Git works completely offline, so you can save snapshots of your work even without internet access.</p>
+        <P class="github">GitHub is a website and cloud service that stores your Git projects online. It allows you to upload your local Git repositories to the internet for backup and sharing. GitHub adds collaboration features that Git alone does not have, such as pull requests for code reviews, issue tracking for bugs, and project boards for task management.</P>
+    </div>
+    <div class="loops">
+        <h2>Daily loop</h2>
+        <ol>
+            <li><strong>Edit</strong> – Make changes to your files.</li>
+            <li><strong>Stage</strong> – Tell Git which changes you want to include: git add .</li>
+            <li><strong>Commit</strong> – Save a snapshot of those changes: git commit -m "your message"</li>
+            <li><strong>Push</strong> – Upload your commits to GitHub: git push</li>
+        </ol>
+    </div>
+    <div class="commands">
+        <h2>Git comands</h2>
+         <ul>
+            <li>git init – Initialize a new Git repository in the current folder.</li>
+            <li>git clone &lt;url&gt; – Copy a remote repository to your local machine.</li>
+            <li>git status – Show which files have been changed, staged, or are untracked.</li>
+            <li>git add &lt;file&gt; – Stage a specific file (use . to stage everything).</li>
+            <li>git commit -m "message" – Save staged changes with a descriptive message.</li>
+            <li>git push – Upload local commits to the remote repository on GitHub.</li>
+            <li>git pull – Download and merge changes from the remote repository.</li>
+            <li>git log – View the commit history for the current branch.</li>
+            <li>git branch – List all branches, or create a new one with git branch &lt;name&gt;.</li>
+            <li>git checkout &lt;branch&gt; – Switch to a different branch.</li>
+        </ul>
+    </div>
+    <div class="commit">
+        <h2>Things I should not commit</h2>
+        <p>Some files should never be pushed to GitHub. Add them to a .gitignore file to keep them out of your repository.</p>
+        <ul>
+            <li>.env – Contains environment variables like API keys and database URLs.</li>
+            <li>Secrets &amp; credentials – Passwords, tokens, or private keys of any kind.</li>
+            <li>node_modules/ – Installed dependencies; they're large and can be reinstalled with npm install.</li>
+            <li>.DS_Store – macOS metadata files that have no relevance to your project.</li>
+         </ul>
+    </div>
+    <footer>
+        <p>Made by: Gilbert Opoku</p>
+    </footer>
 </body>
 </html>
